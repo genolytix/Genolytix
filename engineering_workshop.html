@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Two-Day Workshop on Artificial Intelligence Applications in Engineering, Jadavpur University, Kolkata, 15–16 March 2027.">
+<title>AI Applications in Engineering | Jadavpur University</title>
+<style>
+:root{
+  --navy:#10243a;--blue:#1769aa;--cyan:#28b8c7;--ink:#203044;
+  --muted:#607184;--paper:#f4f8fb;--white:#fff;--line:#dce6ee;
+  --gold:#f2b84b;--shadow:0 18px 48px rgba(16,36,58,.11)
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
+a{color:inherit}
+.container{width:min(1160px,calc(100% - 40px));margin:auto}
+.topbar{background:var(--navy);color:#dceaf6;font-size:.88rem}
+.topbar .container{display:flex;justify-content:space-between;gap:18px;padding:9px 0;flex-wrap:wrap}
+header{background:#fff;position:sticky;top:0;z-index:20;box-shadow:0 4px 18px rgba(16,36,58,.06)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:15px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:800;color:var(--navy);line-height:1.2}
+.brand-mark{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--blue),var(--cyan));display:grid;place-items:center;color:white;font-size:1.25rem}
+.brand small{display:block;color:var(--muted);font-size:.72rem;font-weight:600;margin-top:4px}
+nav{display:flex;gap:23px;align-items:center;flex-wrap:wrap}
+nav a{text-decoration:none;color:#41566a;font-size:.92rem;font-weight:650}
+nav a:hover{color:var(--blue)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:9px;background:var(--cyan);color:#062b3d;text-decoration:none;font-weight:800;border:0;cursor:pointer}
+.btn:hover{filter:brightness(.96);transform:translateY(-1px)}
+.btn-outline{background:transparent;border:1px solid rgba(255,255,255,.55);color:white}
+.hero{position:relative;overflow:hidden;background:linear-gradient(115deg,rgba(9,28,48,.97),rgba(13,71,111,.91)),radial-gradient(circle at 80% 20%,#27b7c8,transparent 35%);color:white}
+.hero:after{content:"";position:absolute;width:560px;height:560px;border:1px solid rgba(255,255,255,.12);border-radius:50%;right:-130px;top:-240px;box-shadow:0 0 0 55px rgba(255,255,255,.035),0 0 0 110px rgba(255,255,255,.025)}
+.hero-inner{position:relative;z-index:1;padding:84px 0 76px;max-width:850px}
+.eyebrow{display:inline-block;color:#a8edf0;font-weight:800;letter-spacing:.13em;text-transform:uppercase;font-size:.78rem}
+.hero h1{font-size:clamp(2.5rem,5.8vw,4.8rem);line-height:1.04;letter-spacing:-.045em;margin:18px 0 20px;max-width:850px}
+.hero p{font-size:1.12rem;color:#d9e8f3;max-width:760px;margin:0 0 28px}
+.hero-meta{display:flex;gap:12px;flex-wrap:wrap;margin:25px 0 30px}
+.pill{border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.09);padding:9px 14px;border-radius:999px;font-size:.92rem}
+.orgline{margin-top:34px;color:#d6e5ef;font-size:.92rem}
+.orgline strong{color:white}
+section{padding:76px 0}
+.section-head{max-width:760px;margin-bottom:32px}
+.kicker{color:var(--blue);text-transform:uppercase;letter-spacing:.14em;font-size:.76rem;font-weight:850}
+h2{font-size:clamp(1.8rem,3.5vw,2.65rem);line-height:1.15;color:var(--navy);letter-spacing:-.03em;margin:9px 0 13px}
+.lead{font-size:1.07rem;color:var(--muted);margin:0}
+.about-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:28px;align-items:stretch}
+.panel,.card{background:white;border:1px solid var(--line);border-radius:17px;box-shadow:var(--shadow)}
+.panel{padding:30px}
+.panel p{margin-top:0;color:#53677a}
+.panel p:last-child{margin-bottom:0}
+.factbox{background:linear-gradient(145deg,#e9f8fa,#edf4fb);border-radius:17px;padding:28px;border:1px solid #d6edf0}
+.factbox h3{color:var(--navy);margin:0 0 18px}
+.fact{padding:13px 0;border-bottom:1px solid #d2e4eb}
+.fact:last-child{border:0}
+.fact b{display:block;color:var(--navy);font-size:.82rem;text-transform:uppercase;letter-spacing:.07em}
+.fact span{color:#425a6d}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{padding:25px;box-shadow:none;transition:.2s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.icon{width:48px;height:48px;border-radius:14px;background:#e4f6f7;color:#087c91;display:grid;place-items:center;font-size:1.4rem;margin-bottom:16px}
+.card h3{margin:0 0 8px;color:var(--navy);font-size:1.12rem}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.highlights{background:var(--navy);color:white}
+.highlights h2{color:white}
+.highlights .lead{color:#c3d5e2}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-top:30px}
+.stat{padding:22px;border:1px solid rgba(255,255,255,.17);border-radius:14px;background:rgba(255,255,255,.06)}
+.stat strong{display:block;font-size:1.45rem;color:#8de5e8}
+.stat span{font-size:.9rem;color:#d2e0eb}
+.topic-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.topic{background:white;border:1px solid var(--line);border-radius:12px;padding:17px 19px;display:flex;gap:13px;align-items:flex-start}
+.topic em{font-style:normal;color:var(--blue);font-weight:900}
+.topic span{font-weight:650}
+.schedule-note{background:#fff8e9;border:1px solid #f2dfb6;border-radius:13px;padding:18px 20px;color:#725522}
+.speaker-box{background:white;border:1px dashed #b9cbd8;border-radius:16px;padding:30px;text-align:center;color:var(--muted)}
+.speaker-box strong{display:block;color:var(--navy);font-size:1.12rem;margin-bottom:6px}
+.speaker-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
+.speaker-card{background:#fff;border:1px solid var(--line);border-radius:15px;padding:21px 23px;box-shadow:0 8px 24px rgba(16,36,58,.045)}
+.speaker-card h3{margin:0 0 5px;color:var(--navy);font-size:1.08rem}
+.speaker-card .affiliation{color:var(--blue);font-size:.9rem;font-weight:750;margin:0 0 9px}
+.speaker-card .expertise{color:var(--muted);font-size:.94rem;margin:0}
+.speaker-disclaimer{margin-top:20px;padding:15px 18px;border-radius:12px;background:#fff8e9;border:1px solid #f2dfb6;color:#725522;font-size:.9rem}
+@media(max-width:650px){.speaker-grid{grid-template-columns:1fr}}
+.cta{background:linear-gradient(120deg,#0f4168,#087f91);color:white;border-radius:22px;padding:42px;display:flex;justify-content:space-between;align-items:center;gap:25px}
+.cta h2{color:white;margin-top:0}
+.cta p{color:#d4e7ef;margin-bottom:0;max-width:670px}
+.cta .btn{background:white;color:#0c4864;white-space:nowrap}
+footer{background:#0a1c2d;color:#c4d2df;padding:38px 0}
+.footer-grid{display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}
+footer strong{color:white}
+footer p{margin:5px 0;color:#aebfcd;font-size:.9rem}
+footer a{color:#8de5e8;text-decoration:none}
+.smallprint{border-top:1px solid rgba(255,255,255,.12);margin-top:25px;padding-top:18px;font-size:.8rem;color:#8fa4b5}
+@media(max-width:850px){nav{gap:12px}nav a:not(.btn){display:none}.about-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.stats{grid-template-columns:1fr 1fr}}
+@media(max-width:580px){.container{width:min(100% - 28px,1160px)}.hero-inner{padding:65px 0}.cards,.topic-grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}section{padding:55px 0}.cta{padding:28px;align-items:flex-start;flex-direction:column}.topbar .container{font-size:.78rem}}
+
+.organiser-band{background:#fff;border-bottom:1px solid var(--line);padding:25px 0 22px}
+.organiser-title{text-align:center;color:var(--muted);font-size:.76rem;font-weight:850;letter-spacing:.16em;text-transform:uppercase;margin:0 0 17px}
+.organiser-logos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:center}
+.organiser-card{min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:5px 12px}
+.organiser-card img{display:block;width:100%;height:104px;object-fit:contain}
+.organiser-card:first-child img{height:116px}
+.organiser-card:nth-child(2) img{max-width:300px}
+.organiser-card:nth-child(3) img{max-width:310px}
+.organiser-name{font-weight:850;color:var(--navy);font-size:.98rem;margin-top:10px;line-height:1.3}
+.organiser-role{font-size:.78rem;color:var(--muted);margin-top:3px}
+@media(max-width:650px){
+ .organiser-band{padding:20px 0}
+ .organiser-logos{grid-template-columns:1fr;gap:14px}
+ .organiser-card{padding:8px 10px;border-bottom:1px solid #edf1f4}
+ .organiser-card:last-child{border-bottom:0}
+ .organiser-card img,.organiser-card:first-child img{height:82px}
+ .organiser-name{margin-top:5px}
+}
+</style>
+</head>
+<body>
+
+<!--
+  LOCAL LOGO FILES: create an "images" folder beside this HTML file and place
+  your logo files inside it using these exact filenames:
+    images/jadavpur-university-logo.png
+    images/genolytix-technology-logo.png
+    images/debaru-foundation-logo.png
+  You may change the filenames in the three img src attributes below.
+-->
+<div class="organiser-band" aria-label="Organising institutions and partners">
+  <div class="container">
+    <p class="organiser-title">Organising Institutions &amp; Partners</p>
+    <div class="organiser-logos">
+      <div class="organiser-card">
+        <img src="Jadavpur_University_Logo.svg.webp" alt="Jadavpur University seal">
+        <div class="organiser-name">Department of Chemical Engineering Jadavpur University</div>
+        <div class="organiser-role">Lead Organiser</div>
+      </div>
+      <div class="organiser-card">
+        <img src="logo-on-light.png" alt="Genolytix Technology logo">
+        <div class="organiser-name">Genolytix Technology</div>
+        <div class="organiser-role">Industry Partner</div>
+      </div>
+      <div class="organiser-card">
+        <img src="IMG-20260828-WA0000.jpg" alt="Debaru Foundation logo">
+        <div class="organiser-name">Debaru Foundation</div>
+        <div class="organiser-role">Organising Partner</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="topbar"><div class="container"><span>Jadavpur University · Kolkata, West Bengal</span><span>15–16 March 2027 · Two-Day Workshop</span></div></div>
+<header>
+  <div class="container nav">
+    <a class="brand" href="#home"><span class="brand-mark">AI</span><span>AI in Engineering<small>Jadavpur University · Kolkata</small></span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a><a href="#themes">Themes</a><a href="#programme">Programme</a><a href="#speakers">Speakers</a><a href="#contact">Contact</a>
+      <a class="btn" href="mailto:genolytix.technology@gmail.com?subject=Workshop%20Registration%20Enquiry">Register interest</a>
+    </nav>
+  </div>
+</header>
+
+<main id="home">
+<section class="hero">
+  <div class="container hero-inner">
+    <span class="eyebrow">Interdisciplinary workshop · 2027</span>
+    <h1>Artificial Intelligence Applications in Engineering</h1>
+    <p>Exploring how machine learning, deep learning and generative AI are reshaping engineering research, design, optimisation, automation and industrial practice.</p>
+    <div class="hero-meta">
+      <span class="pill">📅 15–16 March 2027</span>
+      <span class="pill">📍 Jadavpur University, Kolkata</span>
+      <span class="pill">🎓 Students · Researchers · Faculty · Industry</span>
+    </div>
+    <a class="btn" href="#about">Explore the workshop&nbsp; →</a>
+    <div class="orgline"><strong>Organized by</strong> Department of Chemical Engineering, Jadavpur University<br>
+      <strong>In association with</strong> Genolytix Technology and Debaru Foundation, Kolkata</div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="container">
+    <div class="section-head"><span class="kicker">About the workshop</span><h2>Connecting engineering with intelligent technologies</h2>
+      <p class="lead">A two-day platform for learning, discussion and interdisciplinary exchange on the expanding role of AI in engineering.</p></div>
+    <div class="about-grid">
+      <div class="panel">
+        <p>Artificial Intelligence is transforming the landscape of engineering by introducing new possibilities for innovation, research, design, optimisation, automation and problem-solving. With rapid advances in generative AI, machine learning, deep learning and data-driven technologies, AI is becoming an essential component of modern engineering education, industrial practice and scientific research.</p>
+        <p>This workshop aims to introduce students, research scholars, faculty members and industry professionals to emerging applications of AI across engineering disciplines. Participants will gain exposure to fundamental concepts, practical tools, real-world industrial applications and emerging research opportunities.</p>
+        <p>Through expert lectures, interactive sessions and practical demonstrations, the workshop seeks to bridge conventional engineering practices and emerging AI-driven technologies.</p>
+      </div>
+      <aside class="factbox">
+        <h3>Workshop at a glance</h3>
+        <div class="fact"><b>Dates</b><span>15th–16th March 2027</span></div>
+        <div class="fact"><b>Venue</b><span>Jadavpur University, Kolkata</span></div>
+        <div class="fact"><b>Organiser</b><span>Department of Chemical Engineering, Jadavpur University</span></div>
+        <div class="fact"><b>In association with</b><span>Genolytix Technology and Debaru Foundation, Kolkata</span></div>
+        <div class="fact"><b>Who should attend</b><span>Students, research scholars, faculty and industry professionals</span></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="themes" style="background:#edf3f7">
+  <div class="container">
+    <div class="section-head"><span class="kicker">Application areas</span><h2>AI across engineering disciplines</h2><p class="lead">The workshop will explore foundational methods alongside discipline-specific applications and industrial case studies.</p></div>
+    <div class="cards">
+      <article class="card"><div class="icon">⚙️</div><h3>Mechanical & Manufacturing</h3><p>Smart manufacturing, predictive maintenance, robotics, design optimisation and quality inspection.</p></article>
+      <article class="card"><div class="icon">⚡</div><h3>Electrical & Energy</h3><p>Intelligent control, smart grids, renewable-energy forecasting and energy-system optimisation.</p></article>
+      <article class="card"><div class="icon">▦</div><h3>Electronics & Computing</h3><p>Computer vision, embedded intelligence, VLSI, edge AI and intelligent hardware systems.</p></article>
+      <article class="card"><div class="icon">🏗️</div><h3>Civil & Infrastructure</h3><p>Structural health monitoring, infrastructure analytics, construction planning and smart cities.</p></article>
+      <article class="card"><div class="icon">🧪</div><h3>Chemical & Process Engineering</h3><p>Process modelling, process control, computational simulation and process optimisation.</p></article>
+      <article class="card"><div class="icon">🧬</div><h3>Biomedical & Materials</h3><p>AI-assisted diagnostics, materials discovery, scientific imaging and data-driven research.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="highlights">
+  <div class="container">
+    <div class="section-head"><span class="kicker" style="color:#8de5e8">Workshop experience</span><h2>Learn · Explore · Apply · Collaborate</h2><p class="lead">An opportunity to understand AI concepts and see how they can be translated into engineering solutions.</p></div>
+    <div class="stats">
+      <div class="stat"><strong>2 Days</strong><span>Expert lectures and interactive sessions</span></div>
+      <div class="stat"><strong>Multi-disciplinary</strong><span>Engineering perspectives and applications</span></div>
+      <div class="stat"><strong>Practical</strong><span>Tools, demonstrations and case studies</span></div>
+      <div class="stat"><strong>Collaborative</strong><span>Academic–industry interaction</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="programme">
+  <div class="container">
+    <div class="section-head"><span class="kicker">Topics and programme</span><h2>What the workshop will cover</h2><p class="lead">Indicative themes based on the workshop objectives. Detailed session timings and lecture titles will be announced in the programme.</p></div>
+    <div class="topic-grid">
+      <div class="topic"><em>01</em><span>Fundamentals of Artificial Intelligence and Machine Learning</span></div>
+      <div class="topic"><em>02</em><span>Deep Learning and Generative AI for engineering research</span></div>
+      <div class="topic"><em>03</em><span>AI-assisted process design and optimisation</span></div>
+      <div class="topic"><em>04</em><span>Predictive modelling and intelligent process control</span></div>
+      <div class="topic"><em>05</em><span>Computational simulation and data-driven engineering</span></div>
+      <div class="topic"><em>06</em><span>Materials discovery and engineering informatics</span></div>
+      <div class="topic"><em>07</em><span>Industrial automation and smart manufacturing</span></div>
+      <div class="topic"><em>08</em><span>AI tools for engineering education and research</span></div>
+    </div>
+    <div class="schedule-note" style="margin-top:24px"><strong>Programme announcement:</strong> The detailed day-wise schedule, speaker names, lecture titles and session timings will be published here when confirmed.</div>
+  </div>
+</section>
+
+<section id="speakers" style="background:#edf3f7">
+  <div class="container">
+    <div class="section-head"><span class="kicker">Resource persons</span><h2>Invited speakers</h2><p class="lead">The workshop will bring together experts from universities, research institutions and industry.</p></div>
+    <div class="speaker-grid">
+      <article class="speaker-card"><h3>1. Prof. Snehasis Bannerjee</h3><p class="affiliation">TCS, Kolkata</p><p class="expertise"> AI for Factory & Lab Automation </p></article>
+      <article class="speaker-card"><h3>2. Prof. Debasis Das</h3><p class="affiliation">Abul Kalam Azad University of Technology,West Bengal</p><p class="expertise">AI, IoT</p></article>
+      <article class="speaker-card"><h3>3. Prof. Debotosh Bhattacharjee</h3><p class="affiliation">Jadavpur University</p><p class="expertise">AI and Computer Vision</p></article>
+      <article class="speaker-card"><h3>4. Prof. Jaya Sil</h3><p class="affiliation">IIEST Shibpur</p><p class="expertise">Machine Learning and Intelligent Systems</p></article>
+      <article class="speaker-card"><h3>5. Prof. Subhasis Bhaumik</h3><p class="affiliation">IIEST Shibpur</p><p class="expertise">AI in Robotics and Automation</p></article>
+      <article class="speaker-card"><h3>6. Prof. Kaushik Das Sharma</h3><p class="affiliation">Calcutta University</p><p class="expertise">AI in Bio-electric Signals and Image Processing.</p></article>
+      <article class="speaker-card"><h3>7. Prof. D. K. Pratihar</h3><p class="affiliation">IIT Kharagpur</p><p class="expertise">AI in Robotics and Engineering Optimisation</p></article>
+      <article class="speaker-card"><h3>8. Prof. Paramita Chattopadhyay</h3><p class="affiliation">IIEST, Shibpur</p><p class="expertise">AI, Dynamical systems</p></article>
+      <article class="speaker-card"><h3>9. Prof. Rajarshi Gupta</h3><p class="affiliation">Calcutta University</p><p class="expertise">AI in Electrical Engineering</p></article>
+      <article class="speaker-card"><h3>10.Dr. Arijit Das</h3><p class="affiliation">Aeonix Research and Innovations, Kolkata</p><p class="expertise">AI, IoT and Robotics</p></article>
+    </div>
+    <div class="speaker-disclaimer"><strong>Final Speaker lists and session details will be updated following formal invitations and confirmation of participation.</div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="cta">
+      <div><span class="kicker" style="color:#a8edf0">Join the conversation</span><h2>Be part of the AI-driven engineering future</h2><p>Students, research scholars, faculty members and industry professionals are encouraged to participate and engage with emerging AI applications across engineering.</p></div>
+      <a class="btn" href="mailto:genolytix.technology@gmail.com?subject=AI%20in%20Engineering%20Workshop%20-%20Registration%20Enquiry">Register interest →</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="container">
+    <div class="footer-grid">
+      <div><strong>Two-Day Workshop on<br>Artificial Intelligence Applications in Engineering</strong><p>15–16 March 2027 · Jadavpur University, Kolkata</p></div>
+      <div><strong>Organised by</strong><p>Department of Chemical Engineering<br>Jadavpur University, Kolkata</p></div>
+      <div><strong>In association with</strong><p>Genolytix Technology<br>Debaru Foundation, Kolkata</p></div>
+      <div><strong>Enquiries</strong><p><a href="mailto:genolytix.technology@gmail.com">genolytix.technology@gmail.com</a></p><p>Please use email for registration and programme enquiries.</p></div>
+    </div>
+    <div class="smallprint">© 2027 Workshop on Artificial Intelligence Applications in Engineering. Organised by the Department of Chemical Engineering, Jadavpur University. This page will be updated as programme and registration details are confirmed.</div>
+  </div>
+</footer>
+</body>
+</html>
